@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadia's Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons for Next/Prev Buttons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="gallery-wrapper">
+        <h1 class="gallery-heading">Sadia's <span>Gallery</span></h1>
+
+        <!-- Category Filters (Bonus Task) -->
+        <div class="filter-buttons">
+            <button class="filter-btn active" data-target="all">All</button>
+            <button class="filter-btn" data-target="coding">Coding</button>
+            <button class="filter-btn" data-target="aesthetics">Aesthetics</button>
+            <button class="filter-btn" data-target="gym">Gym Vibes</button>
+        </div>
+
+        <!-- Image Grid -->
+        <div class="image-grid">
+            <!-- Image 1 -->
+            <div class="image-box" data-category="coding">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=500&q=80" alt="Coding 1">
+                <div class="overlay"><span>Code Room</span></div>
+            </div>
+            <!-- Image 2 -->
+            <div class="image-box" data-category="aesthetics">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=500&q=80" alt="Aesthetic 1">
+                <div class="overlay"><span>Neon Light</span></div>
+            </div>
+            <!-- Image 3 -->
+            <div class="image-box" data-category="gym">
+                <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=500&q=80" alt="Gym 1">
+                <div class="overlay"><span>Workout</span></div>
+            </div>
+            <!-- Image 4 -->
+            <div class="image-box" data-category="coding">
+                <img src="https://images.unsplash.com/photo-1542831371-29b0f74f9713?auto=format&fit=crop&w=500&q=80" alt="Coding 2">
+                <div class="overlay"><span>Cyber Space</span></div>
+            </div>
+            <!-- Image 5 -->
+            <div class="image-box" data-category="aesthetics">
+                <img src="https://images.unsplash.com/photo-1513542789411-b6a5d4f31634?auto=format&fit=crop&w=500&q=80" alt="Aesthetic 2">
+                <div class="overlay"><span>Dreamy Vibe</span></div>
+            </div>
+            <!-- Image 6 -->
+            <div class="image-box" data-category="gym">
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=500&q=80" alt="Gym 2">
+                <div class="overlay"><span>Iron Paradise</span></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Lightbox Modal Viewer -->
+    <div class="lightbox">
+        <span class="close-btn">&times;</span>
+        <button class="nav-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+        <img class="lightbox-img" src="" alt="Preview">
+        <button class="nav-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

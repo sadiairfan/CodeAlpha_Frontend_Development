@@ -1,0 +1,176 @@
+/* Global Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Body with a very calm, rich dark/neutral background to tone down pink overload */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1e1e24 0%, #2a282f 100%);
+    overflow: hidden;
+}
+
+/* Wrapper to stack heading and calculator neatly */
+.main-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+/* Elegant Heading Styling */
+.calculator-heading {
+    font-size: 30px;
+    color: #ffffff;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.calculator-heading span {
+    color: #ff75a0; /* Classy Soft Pink Highlight */
+    text-shadow: 0 0 15px rgba(255, 117, 160, 0.3);
+}
+
+/* Frosted Glass Container with a hint of pink tint */
+.calculator-container {
+    width: 350px;
+    padding: 25px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(25px);
+    -webkit-backdrop-filter: blur(25px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.3);
+}
+
+/* Dark Velvet Display Screen with Pink Input Text */
+.display {
+    width: 100%;
+    height: 75px;
+    background: rgba(0, 0, 0, 0.25);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 16px;
+    outline: none;
+    font-size: 36px;
+    color: #ff75a0; /* Neon Soft Pink text for amazing contrast */
+    font-weight: 500;
+    text-align: right;
+    padding: 0 20px;
+    margin-bottom: 25px;
+}
+
+.display::placeholder {
+    color: rgba(255, 117, 160, 0.2);
+}
+
+/* Buttons Grid Layout */
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+/* Standard Number Buttons (Clean Dark Glass) */
+.btn {
+    height: 60px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    border-radius: 14px;
+    font-size: 22px;
+    color: #e2e2e2;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+/* Soft Pink Glow Hover Effect */
+.btn:hover {
+    background: rgba(255, 117, 160, 0.15);
+    color: #ff75a0;
+    border-color: rgba(255, 117, 160, 0.3);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(255, 117, 160, 0.15);
+}
+
+.btn:active {
+    transform: translateY(1px);
+}
+
+/* Action Buttons (C, DEL) - Soft Muted Red */
+.action-btn {
+    background: rgba(255, 107, 107, 0.08);
+    border: 1px solid rgba(255, 107, 107, 0.15);
+    color: #ff5252;
+}
+
+.action-btn:hover {
+    background: rgba(255, 107, 107, 0.25);
+    color: #fff;
+}
+
+/* Operator Buttons (+, -, *, /) - Pastel Pink Accent */
+.operator-btn {
+    background: rgba(255, 117, 160, 0.08);
+    border: 1px solid rgba(255, 117, 160, 0.15);
+    color: #ff75a0;
+}
+
+.operator-btn:hover {
+    background: rgba(255, 117, 160, 0.3);
+    color: #fff;
+}
+
+/* Equal Button (=) - Solid Elegant Pink Pop */
+.equal-btn {
+    background: #ff75a0;
+    border: none;
+    color: #1e1e24;
+    font-weight: 600;
+}
+
+.equal-btn:hover {
+    background: #ff4b81;
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(255, 117, 160, 0.4);
+}
+
+/* ==================== BACKGROUND BACKGROUND SHAPES ==================== */
+
+/* Base style for circles */
+.circle {
+    position: absolute;
+    border-radius: 50%;
+    filter: blur(80px); /* This gives the magical blurry glowing effect */
+    z-index: 1; /* Keeps them behind the calculator */
+    opacity: 0.5;
+}
+
+/* Top-Left Soft Pink Circle */
+.circle-1 {
+    width: 250px;
+    height: 250px;
+    background: #ff75a0;
+    top: 15%;
+    left: 20%;
+}
+
+/* Bottom-Right Deep Orchid/Purple Circle */
+.circle-2 {
+    width: 300px;
+    height: 300px;
+    background: #8854d0;
+    bottom: 15%;
+    right: 20%;
+}
+
+/* Make sure main-wrapper stays on top of the circles */
+.main-wrapper {
+    position: relative;
+    z-index: 10;
+}
